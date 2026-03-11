@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\\u041F\u041A\u0420 Visual Studio\\\u041F\u041A\u0420 LR-3.3 rec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFBA591-07C0-DEE0-9E2A-F8332F56F38E}|unittest 3.3 rec\\unittest 3.3 rec.vcxproj|C:\\Users\\Admin\\OneDrive\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\\u041F\u041A\u0420 Visual Studio\\\u041F\u041A\u0420 LR-3.3 rec\\unittest 3.3 rec\\unittest 3.3 rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3FFBA591-07C0-DEE0-9E2A-F8332F56F38E}|unittest 3.3 rec\\unittest 3.3 rec.vcxproj|solutionrelative:unittest 3.3 rec\\unittest 3.3 rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F1EF7-4F3F-4E56-8105-89F9F0F645F3}|\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec.vcxproj|C:\\Users\\Admin\\OneDrive\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\\u041F\u041A\u0420 Visual Studio\\\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F07F1EF7-4F3F-4E56-8105-89F9F0F645F3}|\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec.vcxproj|solutionrelative:\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u041F\u041A\u0420 LR-3.3 rec.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\\u041F\u041A\u0420 Visual Studio\\\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec.cpp",
+              "RelativeDocumentMoniker": "\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec.cpp",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\\u041F\u041A\u0420 Visual Studio\\\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec.cpp",
+              "RelativeToolTip": "\u041F\u041A\u0420 LR-3.3 rec\\\u041F\u041A\u0420 LR-3.3 rec.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T19:24:06.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "unittest 3.3 rec.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\\u041F\u041A\u0420 Visual Studio\\\u041F\u041A\u0420 LR-3.3 rec\\unittest 3.3 rec\\unittest 3.3 rec.cpp",
+              "RelativeDocumentMoniker": "unittest 3.3 rec\\unittest 3.3 rec.cpp",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0420\u043E\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u0456\u043B\\\u041F\u041A\u0420 Visual Studio\\\u041F\u041A\u0420 LR-3.3 rec\\unittest 3.3 rec\\unittest 3.3 rec.cpp",
+              "RelativeToolTip": "unittest 3.3 rec\\unittest 3.3 rec.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T19:28:41.048Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
